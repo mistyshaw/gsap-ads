@@ -1,0 +1,251 @@
+ @charset "UTF-8";
+/* CSS Document */
+@font-face {
+    font-family: "pncBrandReg";
+    src: url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandReg.eot");
+    src: url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandReg.eot?#iefix") format("embedded-opentype"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandReg.woff2") format("woff2"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandReg.woff") format("woff"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandReg.ttf") format("truetype"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandReg.svg") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "pncBrandMed";
+    src: url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandMed.eot");
+    src: url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandMed.eot?#iefix") format("embedded-opentype"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandMed.woff2") format("woff2"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandMed.woff") format("woff"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandMed.ttf") format("truetype"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandMed.svg") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: "pncBrandBol";
+    src: url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandBol.eot");
+    src: url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandBol.eot?#iefix") format("embedded-opentype"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandBol.woff2") format("woff2"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandBol.woff") format("woff"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandBol.ttf") format("truetype"),  url("https://s0.2mdn.net/creatives/assets/3114666/PNCBrandBol.svg") format("svg");
+    font-weight: normal;
+    font-style: normal;
+}
+body, body * {
+    vertical-align: baseline;
+    border: 0 none;
+    outline: 0;
+    padding: 0;
+    margin: 0;
+}
+/* Div layer for the entire banner. */
+#container_dc {
+    position: absolute;
+    width: 160px;
+    height: 600px;
+    top: 0px;
+    left: 0px;
+    margin: auto;
+    display: none;
+    overflow: hidden;
+}
+#content_dc {
+    background-color: #FFF;
+    position: absolute;
+    width: 160px;
+    height: 600px;
+    bottom: 0px;
+    left: 0px;
+	  letter-spacing: .019rem;
+    z-index: 100;
+}
+/* .hidden{
+	display: none;
+} */
+
+#orangeOverlay1 {
+    position: absolute;
+    top: 0;
+	  left:10px;
+    height: 158px;
+    width: 140px;
+    background-color: rgba(239,126,35,.65);
+}
+#orangeOverlay2 {
+    position: absolute;
+    top: 0;
+	  left:10px;
+    height: 158px;
+    width: 140px;
+    background-color: rgba(239,126,35,1);
+    mix-blend-mode: multiply;
+}
+#borderOverlay {
+    width: 158px;
+    height: 598px;
+    border: 1px solid #838c98;
+    bottom: 0px;
+    left: 0px;
+}
+.imageMask {
+    overflow: hidden;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 160px;
+    height: 600px;
+}
+#heroImage1 {
+    width: 140px;
+    height: 470px;
+    position: absolute;
+    bottom:120px;
+    left: 10px;
+	opacity: 1;
+}
+
+#footer {
+    height: 110px;
+    width: 160px;
+    position: absolute;
+	bottom:0;
+	left: 0;
+    background-color: #838c98;
+	opacity: 1;
+}
+#footerCopy{
+	font-family: pncBrandReg,Arial,Helvitica,sans-serif;
+	font-weight: normal;
+	font-size: 12px;
+	color: #ffffff;
+	position: absolute;
+	opacity: 1;
+	bottom: -28px;
+	left:10px;
+}
+#pncLogo {
+	position: absolute;
+  height: 17px;
+  width: 110px;
+	bottom: 10px;
+	left:10px;
+    
+}
+#ctaFooterContainer{
+	position: absolute;
+	bottom:82px;
+  left:10px;
+	
+}
+#ctaFooter {
+    font-family: pncBrandMed, Arial, Helvetica, sans-serif;
+    font-size: 14px;
+    color: #ffffff;
+    font-weight: normal;
+    position: relative;
+;
+}
+#ctaFooterUnderline {
+    height: 2px;
+    width: 73px;
+    background-color: #f48024;
+    position: relative;
+	opacity:1;
+}
+#copy1 {
+	position: absolute;
+	top:27px;
+	left:17px;
+  font-family: pncBrandBol, Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  font-weight: normal;
+}
+.bulletGroup {
+	position: relative;
+}
+.bulletCopy{
+	position: absolute;
+	top:0;
+	left:22px;
+}
+#copy2a {
+	position: absolute;
+    font-family: pncBrandBol, Arial, Helvetica, sans-serif;
+    color: #ffffff;
+    font-weight: normal;
+	font-size:24px;
+	top:17px;
+	left:20px;
+  letter-spacing: .019rem;
+	line-height: 1.2;
+}
+#copy2b {
+	position: absolute;
+	top:120px;
+	left: 20px;
+}
+#copy2c {
+	position: absolute;
+	top:162px;
+	left:19px;
+}
+#copy2d {
+	position: absolute;
+	top:204px;
+	left:19px;  
+}
+.bulletText{
+	font-size: 14px;
+	font-family: pncBrandBol, Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  font-weight: normal;
+	opacity: 1;
+	letter-spacing: .019rem;
+	line-height: 1;
+}
+
+.checkMark{
+  height: 16px;
+  width: 16px;
+  position: absolute;
+	top:0;
+	left:0;
+}
+#copy3 {
+  font-family: pncBrandBol, Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  font-weight: normal;
+  font-size: 20px;
+  position: absolute;
+  top: 20px;
+  left: 10px;
+  line-height: 1.2;
+  letter-spacing: .019rem;
+  opacity: 1;
+}
+#ctaFinalFrame {
+    width: 119px;
+    height: 30px;
+    color: #000000;
+    background-color: #FFFFFF;
+    font-family: pncBrandMed, Arial, Helvetica, sans-serif;
+    text-align: center;
+    vertical-align: middle;
+    font-size: 14px;
+    line-height: 28px;
+    position: absolute;
+    top: 250px;
+    left: 10px;
+	opacity: 1;
+}
+#rolloverContainer {
+  position: absolute;
+  height: 104px;
+  width: 160px;
+  bottom: -104px;
+  left: 0;
+  z-index: 500;
+	background-image: url("details.png");
+	background-size: contain;
+}
+/* Invisible button for background clickthrough. */
+#background_exit_dc {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0px;
+    left: 0px;
+    cursor: pointer;
+    opacity: 0;
+    z-index: 400;
+}
