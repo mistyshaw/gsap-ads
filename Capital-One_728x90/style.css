@@ -1,0 +1,231 @@
+@font-face {
+  font-family: "Optomist";
+  src: url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_Rg.eot");
+  src: url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_Rg.eot?#iefix")
+      format("embedded-opentype"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_Rg.woff2")
+      format("woff2"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_Rg.woff")
+      format("woff"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_Rg.ttf")
+      format("truetype"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_Rg.svg")
+      format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "OptomistSemi";
+  src: url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_SBd.eot");
+  src: url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_SBd.eot?#iefix")
+      format("embedded-opentype"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_SBd.woff2")
+      format("woff2"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_SBd.woff")
+      format("woff"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_SBd.ttf")
+      format("truetype"),
+    url("https://www.capitalone.com/assets/enterprise/fonts/Optimist_W_SBd.svg")
+      format("svg");
+  font-weight: normal;
+  font-style: normal;
+}
+
+sup{
+  line-height: 0; 
+  font-size: .6em;
+}
+
+p{
+  margin:0;
+}
+
+body {
+  background-color: #ffffff;
+  vertical-align: baseline;
+  border: 0 none;
+  outline: 0;
+  padding: 0;
+  margin: 0;
+  font-family: "Optomist", Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: subpixel-antialiased
+}
+
+#banner_container_dc {
+  width: 728px;
+  height: 90px;
+  border: 1px solid #eaeaea;
+  position: relative;
+  font: 0.9em "OptomistSemi", Arial, Helvetica, sans-serif;
+  color: white;
+  overflow: hidden;
+  box-sizing: border-box;
+}
+
+#content_dc {
+  width: 728px;
+  height: 90px;
+  bottom: 0px;
+  left: 0px;
+  background-color: #10243d;
+  background-size: 728px auto;
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+
+#backgroundExit1 {
+  top:0;
+  left:0;
+  width:100%;
+  height:100%;
+  position: absolute;
+  cursor: pointer;
+  z-index: 500;
+  background: rgba(0,0,0,0);
+}
+
+
+.text{
+  position: absolute;
+  font-family: "OptomistSemi", Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  line-height: 1.1em;
+  width: 100%;
+  text-align: left;
+  left: 154px;
+}
+
+#text-1{
+  text-transform: uppercase;
+  font-size:16.29px;
+  top: 27px;
+}
+
+#text-2{
+  line-height: 1.2em;
+  top: 48px;
+  font-size: 11px;
+  font-family: "Optomist", Arial, Helvetica, sans-serif;
+}
+
+
+
+#credit-container{
+  position: absolute;
+  top: 26px;
+  overflow: hidden;
+  left: 363px;
+  width: 216px;
+  height: 44px;
+}
+
+.credit-card{
+  display: inline-block;
+  position: absolute;
+  width: 63px;
+  height: 39px;
+  border-radius: 2px;
+  border: 1px solid #fff;
+  top: 0;
+  overflow: hidden;
+}
+.credit-card:nth-child(2){
+  left: 75px;
+}
+.credit-card:nth-child(3){
+  left: 150px;
+}
+
+.credit-card img{
+  position: relative;
+}
+
+.credit-card:first-child img{
+  left: -.2px;
+  width: 63px;
+  height: auto;
+}
+
+.credit-card:nth-child(2) img{
+  left: 1px;
+  width: 62px;
+  height: auto;
+}
+
+.credit-card:nth-child(3) img{
+  top: -.5px;
+  left: .5px;
+  width: 62px;
+  height: auto;
+}
+
+
+.bold, b {
+  font-family: "OptomistSemi", Arial, Helvetica, sans-serif;
+  font-weight: normal;
+}
+
+#cta{
+  position: absolute;
+  font-size: 20px;
+  font-family: 'Open Sans', sans-serif;
+  line-height: 41px;
+  text-align: center;
+  width: 100px;
+  height: 41px;
+  right:17px;
+  top:24px;
+  color: #fff;
+  background: #00813f;
+  overflow: hidden;
+  border-radius: 2px;
+}
+
+/* #cta .shine{
+  position: absolute;
+  background: rgba(255,255,255,.6);
+  height: 200%;
+  width: 3px;
+  box-shadow: rgba(255,255,255,.6) 0 0 10px 5px;
+  transform-origin: 50% 50%;
+  transform: rotate(40deg);
+  left: -50%;
+  top: -45%;
+} */
+
+#logo {
+  position: absolute;
+  width: 98px;
+  height: auto;
+  left:29px;;
+  top:31px;
+}
+
+#spotlight{
+  position: absolute;
+  top: -90px;
+  left: 300px;
+
+}
+#spotlight-cover{
+  position: absolute;
+  width: 358px;
+  height: 140px;
+  background-color: #10243d;
+  transform-origin: 100% 0;
+  transform: rotate(13deg);
+  display: none;
+}
+
+
+
+#cover{
+  width:100%;
+  height:100%;
+  position: absolute;
+  top:0;
+  left:0;
+  background: #ffffff;
+}
