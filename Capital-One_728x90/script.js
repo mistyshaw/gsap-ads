@@ -21,7 +21,7 @@ startAd = function (e) {
 	//Establish start date to record display running time later
 	startTime = new Date();
 
-	//Lets buils this ish
+	//Lets build this
 	buildTimeline(this);
 
 };
@@ -65,7 +65,7 @@ buildTimeline = function(e){
 	var repeatIndex = 0;
 	var tl = new TimelineMax({
 		onComplete: function(){
-			//Establish timeline will lopp to .6 second mark on complete - loop after banner "fades in" (cover autoAlpha off)
+			//Establish timeline will loop to .6 second mark on complete - loop after banner "fades in" (cover autoAlpha off)
 			tl.play(.6)
 		}
 	});
